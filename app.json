@@ -1,0 +1,71 @@
+{
+  "expo": {
+    "name": "TutorHub",
+    "slug": "tutorhub",
+    "scheme": "tutorhub",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.jpg",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tutorhub.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "TutorHub uses the camera so you can take a profile photo.",
+        "NSPhotoLibraryUsageDescription": "TutorHub uses your photo library so you can choose a profile photo.",
+        "NSLocationWhenInUseUsageDescription": "TutorHub uses your location to check in when you are within 200 meters of a tutoring room."
+      }
+    },
+    "android": {
+      "package": "com.tutorhub.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#1D3F72",
+        "foregroundImage": "./assets/foreground-icon.jpg",
+        "backgroundImage": "./assets/background-icon.jpg",
+        "monochromeImage": "./assets/monochrome-icon.jpg"
+      },
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.CAMERA",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.RECORD_AUDIO"
+      ],
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.jpg"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.jpg",
+          "imageWidth": 220,
+          "resizeMode": "contain",
+          "backgroundColor": "#1D3F72"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow TutorHub to access your photos so you can choose a profile picture.",
+          "cameraPermission": "Allow TutorHub to use your camera so you can take a profile picture."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow TutorHub to use your location to check in at your tutoring room."
+        }
+      ],
+      "expo-font"
+    ],
+    "owner": "zamnikols-team",
+    "extra": {
+      "eas": {
+        "projectId": "3cb8480a-a2fb-4c59-8228-c24197ef2713"
+      }
+    }
+  }
+}
